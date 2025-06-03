@@ -3,5 +3,9 @@ Welcome to the Operation-Truck-Nuts wiki!
 
 
 
-<img src="https://camo.githubusercontent.com/..." data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="200" height="400" />
+<img src="
+![](https://github.com/SJRoboticsT2/Operation-Truck-Nuts/blob/main/20250502_141405.jpg)
+" width="250" height="250" />
+
+https://github.com/SJRoboticsT2/Operation-Truck-Nuts/blob/main/20250502_141405.jpg
 
