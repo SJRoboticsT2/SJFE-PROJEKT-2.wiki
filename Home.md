@@ -1,6 +1,10 @@
 Autonomous car using Ai-Steam programing 
 
+BY:ST. JHONS WORT MONTESSORI SCHOOL TEAM 
 
+MEMBERS: FRANCIS VINCENT JANEO
+         DOM MIGUEL G. DOMANGUERA
+         DOMINIQUE G. DOMANGUERA
 
 
 
