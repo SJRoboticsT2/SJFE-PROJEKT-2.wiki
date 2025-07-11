@@ -1,8 +1,8 @@
-Autonomous car using Ai-Steam programing 
+Future engineers: Documentation of "Independent Driving Robot"
 
-BY:ST. JHONS WORT MONTESSORI SCHOOL TEAM 
+BY: ST. JOHN'S WORT MONTESSORI SCHOOL TEAM 
 
-MEMBERS: FRANCIS VINCENT JANEO
+MEMBERS: FRANCIS VINCENT JANE
          DOM MIGUEL G. DOMANGUERA
          DOMINIQUE G. DOMANGUERA
 
